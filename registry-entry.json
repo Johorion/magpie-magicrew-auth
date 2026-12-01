@@ -1,0 +1,9 @@
+{
+  "package": "magicrew-auth",
+  "name": "超级麦吉 Magicrew",
+  "providers": ["magicrew", "magicrew-intl"],
+  "summary": {
+    "en": "The OpenAI-compatible gateway behind the agent platform, once per site: Super Magic on letsmagic.cn and MagiCrew on magicrew.ai.",
+    "zh": "Agent 平台背后的 OpenAI 兼容网关，两个站点各一份：国内 letsmagic.cn 的超级麦吉 Super Magic，国际 magicrew.ai 的 MagiCrew。"
+  }
+}
